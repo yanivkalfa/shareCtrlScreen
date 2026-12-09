@@ -259,7 +259,7 @@ Microsoft references of §8 read and cited; D3, D7 and D8 answered by the owner.
   lost; a loopback test that the viewer receives `blocked` and then `normal`.
 - Acceptance: a locked host shows "The remote computer is locked" on the viewer within 2 s, and
   the picture returns by itself after a local unlock.
-- **As built** (in review, branch `task/U1`; device-pending:
+- **As built** (merged to `main` in PR #35, released in 2.3.4; device-pending:
   [checklists/UNLOCK-U1.md](checklists/UNLOCK-U1.md)):
   - `platform-api`: `ScreenState` / `SecureKind` / `BlockReason` and
     `ScreenCapture::screen_state` (default `Normal`) as 10a §3.1, plus `ScreenAccess`: the one
@@ -321,7 +321,7 @@ Microsoft references of §8 read and cited; D3, D7 and D8 answered by the owner.
 - Acceptance: on a device, signing in after the service has been failing to launch for several
   minutes brings the host up within 5 s. Independent of U1; it fixes something that affects users
   today.
-- **As built (in review).**
+- **As built (merged to `main` in PR #35, released in 2.3.4).**
   - `service/src/events.rs` (new, pure, tested on every OS): the control codes and HandlerEx's
     replies (`NO_ERROR` for stop, shutdown, session change and INTERROGATE,
     `ERROR_CALL_NOT_IMPLEMENTED` otherwise); the `WM_WTSSESSION_CHANGE` event values as
